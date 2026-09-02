@@ -278,9 +278,9 @@ ul {
 .metric-value {
   display: block;
   color: var(--color-primary);
-  font-size: 2.2rem;
+  font-size: clamp(1.65rem, 4vw, 2.2rem);
   font-weight: 800;
-  line-height: 1;
+  line-height: 1.08;
 }
 
 .metric-label {
@@ -289,6 +289,29 @@ ul {
   color: var(--color-muted);
   font-weight: 700;
   line-height: 1.35;
+}
+
+.hero-tools {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  padding: 20px;
+  background: rgba(255, 255, 255, 0.72);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius);
+}
+
+.hero-tools span {
+  display: inline-flex;
+  align-items: center;
+  min-height: 32px;
+  padding: 0 11px;
+  border-radius: 999px;
+  background: var(--color-surface);
+  color: var(--color-primary-dark);
+  font-size: 0.88rem;
+  font-weight: 800;
+  box-shadow: 0 6px 14px rgba(23, 32, 42, 0.06);
 }
 
 .two-column {
@@ -618,6 +641,10 @@ ul {
   .metric {
     min-height: auto;
     padding: 20px;
+  }
+
+  .hero-tools {
+    padding: 16px;
   }
 
   .experience-card,
